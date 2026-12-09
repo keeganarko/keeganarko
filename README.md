@@ -14,14 +14,5 @@ I'm a product manager at Capital One, and before that I worked on AI products an
 
 ## Selected Engineering
 
-<img src="assets/icons/model-lab.svg" width="24" height="24" align="top" alt=""> **[Model Lab](https://github.com/keeganarko/model-lab)** &nbsp;<img src="assets/chips/model-lab-2.svg" height="24" align="top" alt="Interpretability, Small open models, Python, PyTorch"><br>
-Single-GPU PyTorch & MLX mechanistic interpretability, sparse autoencoders, causal steering, LoRA training, and quantization.
-
 <img src="assets/icons/relay-mark.svg" width="24" height="24" align="top" alt=""> **[Relay](https://www.relayaiworld.com)** &nbsp;<img src="assets/chips/relay-2.svg" height="24" align="top" alt="For teams, Any coding agent, MCP"><br>
 MCP-native multiplayer collaboration platform across AI coding apps with OAuth 2.1 + PKCE and explicit human release gates.
-
-<img src="assets/icons/receipt-checker.svg" width="24" height="24" align="top" alt=""> **[receipt-checker](https://github.com/keeganarko/receipt-checker)** &nbsp;<img src="assets/chips/receipt-checker-2.svg" height="24" align="top" alt="Verification, Node.js, No dependencies"><br>
-Rebuilds a commit in a clean folder and replays its test suite to verify agent-reported passes.
-
-<img src="assets/icons/compaction-guard.svg" width="24" height="24" align="top" alt=""> **[compaction-guard](https://github.com/keeganarko/compaction-guard)** &nbsp;<img src="assets/chips/compaction-guard-2.svg" height="24" align="top" alt="Safety hook, Claude Code"><br>
-Claude Code hook that saves and SHA-256 verifies a transcript before compaction.
