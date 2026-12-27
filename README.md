@@ -10,7 +10,7 @@ At Microsoft I built the Excel formula repair scoring harness, coauthored [FoRep
 I tested four models on 178 Excel tasks. Nine of 712 repairs matched the answer key on the original sheet but diverged after input changes. Two faulty references explained five of those mismatches. I [reported 16 suspected reference errors](https://github.com/microsoft/prose-benchmarks/issues/27) across two audits.
 
 **[Does a second review improve an agent’s answers?](https://github.com/keeganarko/guided-conversations-eval)**  
-I replayed 576 conversations across 48 scenarios. With one GPT-4.1 mini review protocol, the number of forms matching every expected field fell [from 527 to 499](https://github.com/keeganarko/guided-conversations-eval/blob/main/docs/AUDIT.md#L35-L60).
+I replayed 576 conversations across 48 scenarios. With one GPT-4.1 mini review protocol, the number of forms matching every expected field fell [from 527 to 499](https://github.com/keeganarko/guided-conversations-eval/blob/main/docs/AUDIT.md#exact-matches-before-and-after-review).
 
 **[How much does a JSON parser change a model’s score?](https://github.com/keeganarko/jsonschemabench-eval)**  
 On 1,531 schemas, Gemini 3.5 Flash scored 43.9% when the entire response had to be valid JSON and 99.2% when the parser also accepted one Markdown code block. Same outputs, different grading rules.
