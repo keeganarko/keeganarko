@@ -2,7 +2,7 @@
 
 I build graders and agent runtimes to investigate why language models pass or fail.
 
-At Microsoft I built the Excel formula repair scoring harness, coauthored [FoRepBench](https://arxiv.org/abs/2508.11715), and co-invented two methods for [guided conversations](https://www.keegan.ai/patent/). The open-source implementations below are my independent work.
+At Microsoft, I designed and helped code the FoRepBench evaluation suite for Excel formula repairs. I coauthored the [paper](https://arxiv.org/abs/2508.11715) and co-invented two methods for [guided conversations](https://www.keegan.ai/patent/). The open-source implementations below are my independent work.
 
 ### Evaluation tools
 
